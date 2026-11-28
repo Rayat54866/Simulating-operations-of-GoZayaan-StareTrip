@@ -5,6 +5,7 @@ import javafx.scene.control.CheckBox;
 import javafx.scene.control.ComboBox;
 import javafx.scene.control.TextField;
 
+import java.io.*;
 import java.util.ArrayList;
 
 public class add_Visa_Service_Controller
@@ -51,10 +52,40 @@ public class add_Visa_Service_Controller
         visaTypeCB.setValue(null);
         isVisaAvailableCB.setSelected(false);
 
+        loadData();
+    }
+
+    public static void loadData() {
+
+        try {
+            FileInputStream file = new FileInputStream("VisaServices.bin");
+            ObjectInputStream input = new ObjectInputStream(file);
+
+            serviceList = (ArrayList<Visa_Services>) input.readObject();
+
+            input.close();
+            file.close();
+
+        } catch (Exception e) {
+            System.out.println("No saved data found!");
+        }
     }
 
     @javafx.fxml.FXML
     public void addServiceToBinButtonOA(ActionEvent actionEvent) {
-    }
+        try {
+            FileOutputStream file = new FileOutputStream("VisaServices.bin");
+            ObjectOutputStream output = new ObjectOutputStream(file);
 
+            output.writeObject(serviceList);
+
+            output.close();
+            file.close();
+
+            System.out.println("Data saved to bin file!");
+
+        } catch (IOException e) {
+            System.out.println("Error saving data!");
+        }
+    }
 }

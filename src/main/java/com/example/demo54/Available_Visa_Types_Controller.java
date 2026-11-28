@@ -1,11 +1,8 @@
 package com.example.demo54;
 
-import javafx.collections.FXCollections;
 import javafx.scene.control.TableColumn;
 import javafx.scene.control.TableView;
 import javafx.scene.control.cell.PropertyValueFactory;
-
-import java.util.ArrayList;
 
 public class Available_Visa_Types_Controller
 {

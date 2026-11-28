@@ -1,6 +1,8 @@
 package com.example.demo54;
 
-public class Visa_Services {
+import java.io.Serializable;
+
+public class Visa_Services implements Serializable {
     private String countryName, visaType, processingTime;
     private float serviceFee;
     private boolean isVisaAvailable;

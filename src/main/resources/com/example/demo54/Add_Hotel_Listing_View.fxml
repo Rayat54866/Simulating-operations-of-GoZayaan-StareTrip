@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo54.add_Hotel_Listing_Controller">
+   <children>
+      <TextField fx:id="hotelNameTF" layoutX="233.0" layoutY="61.0" />
+      <Label layoutX="146.0" layoutY="65.0" text="Hotel Name:" />
+      <TextField fx:id="cityNameTF" layoutX="233.0" layoutY="102.0" />
+      <Label layoutX="188.0" layoutY="106.0" text="City:" />
+      <ComboBox fx:id="hotelCatagoryCB" layoutX="233.0" layoutY="152.0" prefWidth="150.0" />
+      <Label layoutX="162.0" layoutY="156.0" text="Catagory:" />
+      <TextField fx:id="contactNumberTF" layoutX="233.0" layoutY="187.0" />
+      <Label layoutX="120.0" layoutY="191.0" text="Contact Number:" />
+      <Button layoutX="262.0" layoutY="264.0" mnemonicParsing="false" onAction="#addHotelListingButtonOA" text="Add Listing" />
+      <CheckBox fx:id="isAvailableCheckBox" layoutX="233.0" layoutY="233.0" mnemonicParsing="false" text="Is Available?" />
+   </children>
+</AnchorPane>

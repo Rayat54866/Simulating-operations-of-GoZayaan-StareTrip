@@ -1,5 +1,8 @@
 package com.example.demo54;
 
+import javafx.event.ActionEvent;
+import javafx.scene.control.Label;
+
 public class Hotel_Partner_dashboard_Controller
 {
     @javafx.fxml.FXML

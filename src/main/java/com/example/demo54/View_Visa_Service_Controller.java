@@ -30,5 +30,6 @@ public class View_Visa_Service_Controller
 
         visaServicesTV.getItems().addAll(add_Visa_Service_Controller.serviceList);
 
+
     }
 }
