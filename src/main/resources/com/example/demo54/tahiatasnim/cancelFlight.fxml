@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="751.0" prefWidth="814.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo54.CancelFlightController">
+   <children>
+      <Text layoutX="277.0" layoutY="63.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Cancel Flights and notify affected users">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+      <TableView fx:id="cancelFlightTV" layoutX="118.0" layoutY="187.0" prefHeight="250.0" prefWidth="603.0">
+        <columns>
+          <TableColumn fx:id="flightNumTC" prefWidth="122.66661834716797" text="flight number" />
+          <TableColumn fx:id="routeTC" prefWidth="122.00001525878906" text="route" />
+            <TableColumn fx:id="depDateTC" prefWidth="120.0" text="departure date" />
+            <TableColumn fx:id="depTimeTC" prefWidth="113.99996948242188" text="departure time" />
+            <TableColumn fx:id="flightStatusTC" prefWidth="128.66668701171875" text="flight status" />
+        </columns>
+      </TableView>
+      <Button layoutX="504.0" layoutY="470.0" mnemonicParsing="false" onAction="#cancelFlightButton" prefHeight="25.0" prefWidth="111.0" text="Cancel Flight" />
+      <Button layoutX="192.0" layoutY="470.0" mnemonicParsing="false" onAction="#handleBackButton" prefHeight="25.0" prefWidth="96.0" text="Back" />
+   </children>
+</AnchorPane>

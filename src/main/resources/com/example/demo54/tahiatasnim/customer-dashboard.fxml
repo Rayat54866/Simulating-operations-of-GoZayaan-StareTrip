@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="781.0" prefWidth="841.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo54.CustomerDashboardController">
+   <children>
+      <Label layoutX="340.0" layoutY="40.0" text="GoZayaan">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label layoutX="323.0" layoutY="101.0" text="Customar Dashboard">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Button layoutX="164.0" layoutY="200.0" mnemonicParsing="false" onAction="#handleSearchFlightsButton" prefHeight="25.0" prefWidth="96.0" text="Search Flights" />
+      <Button layoutX="164.0" layoutY="324.0" mnemonicParsing="false" onAction="#handleBookFlightButton" prefHeight="25.0" prefWidth="89.0" text="Book Flight" />
+      <Button layoutX="164.0" layoutY="447.0" mnemonicParsing="false" onAction="#handleSearchHotelsButton" text="Search Hotels" />
+      <Button layoutX="164.0" layoutY="566.0" mnemonicParsing="false" onAction="#handleBookHotelButton" prefHeight="25.0" prefWidth="89.0" text="Book Hotel" />
+      <Button layoutX="550.0" layoutY="188.0" mnemonicParsing="false" onAction="#handleMakePaymentButton" prefHeight="25.0" prefWidth="114.0" text="Make Payment" />
+      <Button layoutX="550.0" layoutY="324.0" mnemonicParsing="false" onAction="#handleMyBookingsButton" prefHeight="25.0" prefWidth="114.0" text="My Bookings" />
+      <Button layoutX="550.0" layoutY="447.0" mnemonicParsing="false" onAction="#handleCancelBookingButton" prefHeight="25.0" prefWidth="114.0" text="Cancel Booking" />
+      <Button layoutX="558.0" layoutY="566.0" mnemonicParsing="false" onAction="#handleViewConfirmationButton" text="View  Booking Confirmation" />
+   </children>
+</AnchorPane>

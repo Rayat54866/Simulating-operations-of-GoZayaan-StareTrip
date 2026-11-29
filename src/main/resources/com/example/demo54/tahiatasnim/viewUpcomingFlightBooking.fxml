@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="672.0" prefWidth="754.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo54.ViewUpcomingFlightBookingController">
+   <children>
+      <Label layoutX="281.0" layoutY="48.0" text="Upcoming flight bookings">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <TableView fx:id="ViewUpcomingFlightBookingTV" layoutX="80.0" layoutY="182.0" prefHeight="244.0" prefWidth="593.0">
+        <columns>
+          <TableColumn fx:id="flightNumTC" prefWidth="111.33330535888672" text="flight number" />
+          <TableColumn fx:id="routeTC" prefWidth="102.00001525878906" text="route" />
+            <TableColumn fx:id="departureDateTC" prefWidth="115.99993896484375" text="departure date" />
+            <TableColumn fx:id="bookedSeatsTC" prefWidth="125.33334350585938" text="booked seats" />
+            <TableColumn fx:id="bookingStatusTC" prefWidth="140.00003051757812" text="booking status" />
+        </columns>
+      </TableView>
+      <Button layoutX="452.0" layoutY="455.0" mnemonicParsing="false" onAction="#handleViewDetailsButton" text="View Details" />
+      <Button layoutX="202.0" layoutY="455.0" mnemonicParsing="false" onAction="#handleBackButton" prefHeight="25.0" prefWidth="57.0" text="Back" />
+   </children>
+</AnchorPane>
