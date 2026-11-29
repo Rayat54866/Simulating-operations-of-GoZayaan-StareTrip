@@ -1,4 +1,4 @@
-package com.example.demo54;
+package com.example;
 
 import javafx.application.Application;
 
