@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.TilePane?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="827.0" prefWidth="846.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo54.BookFlightController">
+   <children>
+      <AnchorPane layoutX="217.0" layoutY="640.0" prefHeight="102.0" prefWidth="283.0" />
+      <AnchorPane layoutX="57.0" layoutY="370.0" prefHeight="247.0" prefWidth="707.0">
+         <children>
+            <Label layoutX="340.0" layoutY="51.0" text="Passenger Information" />
+            <Label fx:id="nameLabel" layoutX="340.0" layoutY="83.0" text="Name" />
+            <Label fx:id="noOfPassengerLabel" layoutX="340.0" layoutY="111.0" text="Number Of Passengers" />
+            <Label fx:id="totalFareLabel" layoutX="340.0" layoutY="141.0" text="Total Fare" />
+            <Button layoutX="340.0" layoutY="186.0" mnemonicParsing="false" onAction="#handleConfirmBookingButton" text="Confirm Booking" />
+         </children>
+      </AnchorPane>
+      <AnchorPane layoutX="45.0" layoutY="229.0" prefHeight="151.0" prefWidth="741.0">
+         <children>
+            <Button layoutX="339.0" layoutY="124.0" mnemonicParsing="false" onAction="#handleBookNowButton" prefHeight="25.0" prefWidth="371.0" text="Book Now" />
+            <Button layoutX="46.0" layoutY="82.0" mnemonicParsing="false" onAction="#handleContinueButton" prefHeight="25.0" prefWidth="692.0" text="Continue" />
+         </children></AnchorPane>
+      <TilePane layoutX="185.0" layoutY="361.0" />
+      <TableView fx:id="availableFlightsTableView" layoutX="57.0" layoutY="75.0" prefHeight="95.0" prefWidth="661.0">
+        <columns>
+          <TableColumn fx:id="fligtTableCol" prefWidth="102.66667938232422" text="Flight" />
+          <TableColumn fx:id="routeTableCol" prefWidth="117.99996948242188" text="Route" />
+            <TableColumn fx:id="dateTableCol" prefWidth="115.3333740234375" text="Date" />
+            <TableColumn fx:id="fareTableCol" prefWidth="143.33334350585938" text="Fare" />
+            <TableColumn fx:id="availableSeatsTableCol" prefWidth="182.66668701171875" text="Available seats" />
+        </columns>
+      </TableView>
+      <Text layoutX="57.0" layoutY="54.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Available Flights" wrappingWidth="104.38931274414062" />
+      <Text layoutX="57.0" layoutY="249.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Passenger Information" />
+      <TextField fx:id="enterYourNameTF" layoutX="57.0" layoutY="265.0" promptText="Enter Your Name" />
+      <Text layoutX="74.0" layoutY="291.0" strokeType="OUTSIDE" strokeWidth="0.0" />
+      <TextField fx:id="ageTF" layoutX="231.0" layoutY="265.0" promptText="Age" />
+      <ComboBox fx:id="genderCMB" layoutX="415.0" layoutY="266.0" prefWidth="150.0" promptText="Gender" />
+      <TextField fx:id="contactNumberTF" layoutX="618.0" layoutY="266.0" promptText="Contact Number" />
+      <Text layoutX="65.0" layoutY="393.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Booking Summary" />
+      <Label fx:id="airlineLabel" layoutX="65.0" layoutY="414.0" prefHeight="39.0" prefWidth="119.0" text="Airline" />
+      <Label fx:id="fromLabel" layoutX="65.0" layoutY="453.0" prefHeight="17.0" prefWidth="53.0" text="From" />
+      <Label fx:id="toLabel" layoutX="65.0" layoutY="483.0" text="To" />
+      <Label fx:id="dateLabel" layoutX="65.0" layoutY="511.0" prefHeight="17.0" prefWidth="59.0" text="Date" />
+      <Label fx:id="farePerPassengerLabel" layoutX="64.0" layoutY="542.0" prefHeight="17.0" prefWidth="131.0" text="Fare per passenger" />
+      <Text layoutX="63.0" layoutY="604.0" strokeType="OUTSIDE" strokeWidth="0.0" />
+      <Label text="Label" />
+      <Label fx:id="bookingConfirmedLabel" layoutX="256.0" layoutY="650.0" prefHeight="64.0" prefWidth="248.0" text="                  Booking Confirmed" />
+   </children>
+</AnchorPane>
