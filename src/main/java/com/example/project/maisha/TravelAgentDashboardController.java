@@ -29,7 +29,7 @@ public class TravelAgentDashboardController
     @javafx.fxml.FXML
     public void logoutButtonOA(ActionEvent actionEvent) {
         try {
-            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("loginView.fxml"));
+            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/com/example/.maisha/loginView.fxml"));
             Scene scene = new Scene(fxmlLoader.load());
             Stage stage = (Stage)((Node)(actionEvent.getSource())).getScene().getWindow();
             stage.setTitle("Hello!");
@@ -46,7 +46,7 @@ public class TravelAgentDashboardController
     @javafx.fxml.FXML
     public void viewClientProfileButtonOA(ActionEvent actionEvent) {
         try {
-            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("ViewClientProfile.fxml"));
+            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/com/example/.maisha/ViewClientProfile.fxml"));
             dashboardBoarderpane.setCenter(fxmlLoader.load());
         } catch (IOException e) {
             throw new RuntimeException(e);
@@ -56,7 +56,7 @@ public class TravelAgentDashboardController
     @FXML
     public void addClienttButtonOA(ActionEvent actionEvent) {
         try {
-            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("AddClient.fxml"));
+            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/com/example/.maisha/AddClient.fxml"));
             dashboardBoarderpane.setCenter(fxmlLoader.load());
         } catch (IOException e) {
             throw new RuntimeException(e);
@@ -70,7 +70,7 @@ public class TravelAgentDashboardController
     @FXML
     public void SearchClientButtonOA(ActionEvent actionEvent) {
         try {
-            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("SearchClient.fxml"));
+            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/com/example/.maisha/SearchClient.fxml"));
             dashboardBoarderpane.setCenter(fxmlLoader.load());
         } catch (IOException e) {
             throw new RuntimeException(e);
@@ -80,7 +80,7 @@ public class TravelAgentDashboardController
     @FXML
     public void clientByGenderOA(ActionEvent actionEvent) {
         try {
-            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("ClientByGender.fxml"));
+            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/com/example/.maisha/ClientByGender.fxml"));
             dashboardBoarderpane.setCenter(fxmlLoader.load());
         } catch (IOException e) {
             throw new RuntimeException(e);
@@ -90,7 +90,7 @@ public class TravelAgentDashboardController
     @FXML
     public void updateClientProfileButtonOA(ActionEvent actionEvent) {
         try {
-            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("UpdateClientProfile.fxml"));
+            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/com/example/.maisha/UpdateClientProfile.fxml"));
             dashboardBoarderpane.setCenter(fxmlLoader.load());
         } catch (IOException e) {
             throw new RuntimeException(e);
@@ -100,7 +100,7 @@ public class TravelAgentDashboardController
     @FXML
     public void handleDeleteClientProfile(ActionEvent actionEvent) {
         try {
-            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("DeleteClientProfile.fxml"));
+            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/com/example/.maisha/DeleteClientProfile.fxml"));
             dashboardBoarderpane.setCenter(fxmlLoader.load());
         } catch (IOException e) {
             throw new RuntimeException(e);
@@ -110,7 +110,7 @@ public class TravelAgentDashboardController
     @FXML
     public void numberOfClientButtonOA(ActionEvent actionEvent) {
         try {
-            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("NumberOfClient.fxml"));
+            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/com/example/.maisha/NumberOfClient.fxml"));
             dashboardBoarderpane.setCenter(fxmlLoader.load());
         } catch (IOException e) {
             throw new RuntimeException(e);
@@ -120,7 +120,7 @@ public class TravelAgentDashboardController
     @FXML
     public void ClientContactinfoButtonOA(ActionEvent actionEvent) {
         try {
-            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("ClientContactInformation.fxml"));
+            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/com/example/.maisha/ClientContactInformation.fxml"));
             dashboardBoarderpane.setCenter(fxmlLoader.load());
         } catch (IOException e) {
             throw new RuntimeException(e);
