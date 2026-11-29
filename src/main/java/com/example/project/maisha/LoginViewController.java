@@ -42,9 +42,9 @@ public class LoginViewController {
             FXMLLoader fxmlLoader;
 
             if (dashboardCombobox.getValue().equals("Travel Agent")) {
-                fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("TravelAgentDashboard.fxml"));
+                fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/com/example/.maisha/TravelAgentDashboard.fxml"));
             } else {
-                fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("TourPackageManagerDashboard.fxml"));
+                fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/com/example/.maisha/TourPackageManagerDashboard.fxml"));
             }
 
             Scene scene = new Scene(fxmlLoader.load());

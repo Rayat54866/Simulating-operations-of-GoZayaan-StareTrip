@@ -63,47 +63,55 @@ public class ViewClientProfileController
 
 
     @javafx.fxml.FXML
-    public void loadClientFromClientbinfileOA(ActionEvent actionEvent)throws IOException {
-        FileInputStream fis = null;
-        ObjectInputStream ois = null;
-        try{
-            File f = new File("Client.bin");
-            fis = new FileInputStream(f);
-            ois = new ObjectInputStream(fis);
-            while(true){
-                ClientTV2.getItems().add((Client)ois.readObject());
+    public void loadClientFromClientbinfileOA(ActionEvent actionEvent) throws IOException {
+        ClientTV2.getItems().clear();
+        File f = new File("Client.bin");
+        if (!f.exists() || f.length() == 0) {
+            return;
+        }
+        try (FileInputStream fis = new FileInputStream(f);
+             ObjectInputStream ois = new ObjectInputStream(fis)) {
+            while (true) {
+                try {
+                    Client c = (Client) ois.readObject();
+                    if (c != null) {
+                        ClientTV2.getItems().add(c);
+                    }
+                } catch (EOFException e) {
+                    break;
+                }
             }
-        } catch (Exception e){
-            ois.close();
-
-
+        } catch (Exception e) {
+            e.printStackTrace();
         }
     }
 
     @javafx.fxml.FXML
     public void loadClientFromClientTextFileOA(ActionEvent actionEvent) {
-        try{
-            File f = new File( "Client.txt");
-            Scanner s = new Scanner(f);
-            String str = "";
-            String [] Tokens ;
-            while (s.hasNextLine()){
-                str = s.nextLine();
-                Tokens = str.split(",");
-                Client c = new Client(
-                        // public Client(String address, String agentID, String email, String gender, String name, String phone)
-                        Tokens [0],
-                        Tokens [1],
-                        Tokens [2],
-                        Tokens [3],
-                        Tokens [4],
-                        Tokens [5]
-                );
-                ClientTV1.getItems().add(c);
-
-
+        ClientTV1.getItems().clear();
+        File f = new File("Client.txt");
+        if (!f.exists()) {
+            return;
+        }
+        try (Scanner s = new Scanner(f)) {
+            while (s.hasNextLine()) {
+                String str = s.nextLine().trim();
+                if (str.isEmpty()) continue;
+                String[] Tokens = str.split(",");
+                if (Tokens.length >= 6) {
+                    // Client.txt has: address, ClientID, name, email, phone, gender
+                    // Constructor: (address, agentID, email, gender, name, phone)
+                    Client c = new Client(
+                            Tokens[0].trim(),
+                            Tokens[1].trim(),
+                            Tokens[3].trim(),
+                            Tokens[5].trim(),
+                            Tokens[2].trim(),
+                            Tokens[4].trim()
+                    );
+                    ClientTV1.getItems().add(c);
+                }
             }
-
         } catch (FileNotFoundException e) {
             throw new RuntimeException(e);
         }

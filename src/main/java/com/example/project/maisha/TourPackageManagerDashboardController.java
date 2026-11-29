@@ -4,7 +4,10 @@ import com.example.project.HelloApplication;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
+import javafx.scene.Node;
+import javafx.scene.Scene;
 import javafx.scene.layout.BorderPane;
+import javafx.stage.Stage;
 
 public class TourPackageManagerDashboardController
 {
@@ -19,6 +22,17 @@ public class TourPackageManagerDashboardController
 
     @javafx.fxml.FXML
     public void logout(ActionEvent actionEvent) {
+        try {
+            FXMLLoader fxmlLoader = new FXMLLoader(
+                    HelloApplication.class.getResource("/com/example/.maisha/loginView.fxml"));
+            Scene scene = new Scene(fxmlLoader.load());
+            Stage stage = (Stage) ((Node) (actionEvent.getSource())).getScene().getWindow();
+            stage.setTitle("Hello!");
+            stage.setScene(scene);
+            stage.show();
+        } catch (Exception e) {
+            throw new RuntimeException(e);
+        }
     }
 
 
@@ -26,7 +40,7 @@ public class TourPackageManagerDashboardController
     public void managePAckageAvailability(ActionEvent actionEvent) {
             try {
                 FXMLLoader fxmlLoader = new FXMLLoader(
-                        HelloApplication.class.getResource("ManagePackageAvailability.fxml"));
+                        HelloApplication.class.getResource("/com/example/.maisha/ManagePackageAvailability.fxml"));
 
                 DashboardBoarderpane.setCenter(fxmlLoader.load());
 
@@ -40,7 +54,7 @@ public class TourPackageManagerDashboardController
     public void ViewTourPackage(ActionEvent actionEvent) {
         try {
             FXMLLoader fxmlLoader = new FXMLLoader(
-                    HelloApplication.class.getResource("ViewAllTourPackage.fxml"));
+                    HelloApplication.class.getResource("/com/example/.maisha/ViewAllTourPackage.fxml"));
 
             DashboardBoarderpane.setCenter(fxmlLoader.load());
 
@@ -53,7 +67,7 @@ public class TourPackageManagerDashboardController
     public void searchPackageBydestination(ActionEvent actionEvent) {
         try {
             FXMLLoader fxmlLoader = new FXMLLoader(
-                    HelloApplication.class.getResource("PackageSearchByDestination.fxml"));
+                    HelloApplication.class.getResource("/com/example/.maisha/PackageSearchByDestination.fxml"));
 
             DashboardBoarderpane.setCenter(fxmlLoader.load());
 
@@ -66,7 +80,7 @@ public class TourPackageManagerDashboardController
     public void addNewTourPackage(ActionEvent actionEvent) {
         try {
             FXMLLoader fxmlLoader = new FXMLLoader(
-                    HelloApplication.class.getResource("AddTourPackage.fxml"));
+                    HelloApplication.class.getResource("/com/example/.maisha/AddTourPackage.fxml"));
 
             DashboardBoarderpane.setCenter(fxmlLoader.load());
 
@@ -79,7 +93,7 @@ public class TourPackageManagerDashboardController
     public void updatePackageInformation(ActionEvent actionEvent) {
         try {
             FXMLLoader fxmlLoader = new FXMLLoader(
-                    HelloApplication.class.getResource("UpdateTourPackageInfo.fxml"));
+                    HelloApplication.class.getResource("/com/example/.maisha/UpdateTourPackageInfo.fxml"));
 
             DashboardBoarderpane.setCenter(fxmlLoader.load());
 
@@ -94,7 +108,7 @@ public class TourPackageManagerDashboardController
     public void searchTourPackageButton(ActionEvent actionEvent) {
         try {
             FXMLLoader fxmlLoader = new FXMLLoader(
-                    HelloApplication.class.getResource("SearchTourPackage.fxml"));
+                    HelloApplication.class.getResource("/com/example/.maisha/SearchTourPackage.fxml"));
 
             DashboardBoarderpane.setCenter(fxmlLoader.load());
 
@@ -107,7 +121,7 @@ public class TourPackageManagerDashboardController
     public void viewAllTourPackageButton(ActionEvent actionEvent) {
         try {
             FXMLLoader fxmlLoader = new FXMLLoader(
-                    HelloApplication.class.getResource("ViewAllTourPackage.fxml"));
+                    HelloApplication.class.getResource("/com/example/.maisha/ViewAllTourPackage.fxml"));
 
             DashboardBoarderpane.setCenter(fxmlLoader.load());
 
@@ -120,7 +134,7 @@ public class TourPackageManagerDashboardController
     public void ViewTotalTourPackage(ActionEvent actionEvent) {
         try {
             FXMLLoader fxmlLoader = new FXMLLoader(
-                    HelloApplication.class.getResource("ViewTotalTourPackage.fxml"));
+                    HelloApplication.class.getResource("/com/example/.maisha/ViewTotalTourPackage.fxml"));
 
             DashboardBoarderpane.setCenter(fxmlLoader.load());
 
@@ -134,7 +148,7 @@ public class TourPackageManagerDashboardController
     public void deleteTourPackageButton(ActionEvent actionEvent) {
         try {
             FXMLLoader fxmlLoader = new FXMLLoader(
-                    HelloApplication.class.getResource("deleteTourPackage.fxml"));
+                    HelloApplication.class.getResource("/com/example/.maisha/deleteTourPackage.fxml"));
 
             DashboardBoarderpane.setCenter(fxmlLoader.load());
 
