@@ -10,9 +10,15 @@ public class Hotel_Count_Controller
 
     @javafx.fxml.FXML
     public void initialize() {
+
+        hotelCountLabel.setText(String.valueOf(Hotel_Data.hotelList.size()));
+
     }
 
     @javafx.fxml.FXML
     public void hotelCountRefreshButtonOA(ActionEvent actionEvent) {
+
+        hotelCountLabel.setText(String.valueOf(Hotel_Data.hotelList.size()));
+
     }
 }
