@@ -1,5 +1,7 @@
 package com.example.demo54;
 
+import com.example.demo54.Rayat.User3.Visa_Service_Provider_dashboard_Controller;
+import com.example.demo54.Rayat.User4.Hotel_Partner_dashboard_Controller;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Node;
@@ -44,7 +46,7 @@ public class Login_Controller
 
             else if (userType.equals("Visa Service Provider")) {
                 if (userID.equals("4567") && password.equals("4567")) {
-                    FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("Visa_Service_Provider_dashboard.fxml"));
+                    FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/com/example/demo54/User3/Visa_Service_Provider_dashboard.fxml"));
                     Scene scene = new Scene(fxmlLoader.load());
                     Stage stage = (Stage)((Node)(actionEvent.getSource())).getScene().getWindow();
                     stage.setTitle("GoZayaan");
@@ -61,7 +63,7 @@ public class Login_Controller
             }
             else if (userType.equals("Hotel Partner")) {
                 if (userID.equals("2345") && password.equals("2345")) {
-                    FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("Hotel_Partner_dashboard.fxml"));
+                    FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/com/example/demo54/User4/Hotel_Partner_dashboard.fxml"));
                     Scene scene = new Scene(fxmlLoader.load());
                     Stage stage = (Stage)((Node)(actionEvent.getSource())).getScene().getWindow();
                     stage.setTitle("GoZayaan");
