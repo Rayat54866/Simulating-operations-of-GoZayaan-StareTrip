@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="789.0" prefWidth="862.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo54.ViewRevenueController">
+   <children>
+      <TextField fx:id="flightNoTF" layoutX="79.0" layoutY="122.0" promptText="Flight Number" />
+      <DatePicker fx:id="startDateDP" layoutX="350.0" layoutY="122.0" promptText="start date" />
+      <DatePicker fx:id="endDateDP" layoutX="620.0" layoutY="122.0" promptText="end date" />
+      <Button layoutX="265.0" layoutY="210.0" mnemonicParsing="false" onAction="#handleViewRevenueButton" prefHeight="25.0" prefWidth="301.0" text="View Revenue" />
+      <TableView fx:id="viewRevenueTV" layoutX="162.0" layoutY="295.0" prefHeight="200.0" prefWidth="508.0">
+        <columns>
+          <TableColumn fx:id="flightNoTC" prefWidth="154.66664123535156" text="Flight Number" />
+          <TableColumn fx:id="noOfConfirmedBookingTC" prefWidth="216.00003051757812" text="Number Of Confirmed Booking" />
+            <TableColumn fx:id="totalRevenueTC" prefWidth="138.66668701171875" text="Total Revenue" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

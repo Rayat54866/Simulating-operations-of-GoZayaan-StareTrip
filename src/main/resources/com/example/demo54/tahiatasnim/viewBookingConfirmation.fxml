@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="612.0" prefWidth="774.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo54.ViewBookingsConfirmationController">
+   <children>
+      <TableView fx:id="bookingHistoryTV" layoutX="57.0" layoutY="108.0" prefHeight="261.0" prefWidth="660.0">
+         <columns>
+            <TableColumn fx:id="refTC" prefWidth="118.66667938232422" text="Reference" />
+            <TableColumn fx:id="typeTC" prefWidth="121.33338928222656" text="Type" />
+            <TableColumn fx:id="travelStayDateTC" prefWidth="131.33331298828125" text="Travel/Stay date" />
+            <TableColumn fx:id="bookingDateTC" prefWidth="114.66665649414062" text="Booking date" />
+            <TableColumn fx:id="bookingStatusTC" prefWidth="172.66668701171875" text="Booking Status" />
+         </columns>
+      </TableView>
+      <Button layoutX="255.0" layoutY="410.0" mnemonicParsing="false" onAction="#handleCancelBookingButton" prefHeight="25.0" prefWidth="131.0" text="Cancel Booking" />
+      <Button layoutX="445.0" layoutY="410.0" mnemonicParsing="false" onAction="#handleViewConfirmationButton" prefHeight="25.0" prefWidth="122.0" text="View Confirmation" />
+      <Label layoutX="299.0" layoutY="45.0" text="View Booking Confirmation">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

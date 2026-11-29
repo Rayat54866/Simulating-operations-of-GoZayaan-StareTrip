@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="657.0" prefWidth="737.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo54.SearchHotelsController">
+   <children>
+      <TextField fx:id="destinationTextField" layoutX="117.0" layoutY="142.0" promptText="Destination" />
+      <TextField fx:id="numberOfGuestsTextField" layoutX="117.0" layoutY="193.0" promptText="Number of guests" />
+      <DatePicker fx:id="checkInDateDP" layoutX="389.0" layoutY="142.0" promptText="Check-in date" />
+      <DatePicker fx:id="checkOutDateDP" layoutX="389.0" layoutY="193.0" promptText="Check-out date" />
+      <Button layoutX="117.0" layoutY="282.0" mnemonicParsing="false" onAction="#handleSearchHotelsButton" prefHeight="25.0" prefWidth="468.0" text="Search Hotels" />
+   </children>
+</AnchorPane>

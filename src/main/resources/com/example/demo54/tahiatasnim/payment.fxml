@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="705.0" prefWidth="835.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo54.PaymentController">
+   <children>
+      <Text layoutX="314.0" layoutY="36.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Payment method" wrappingWidth="130.1367416381836">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </Text>
+      <RadioButton fx:id="bKashRadioButton" layoutX="108.0" layoutY="74.0" mnemonicParsing="false" text="bKash" />
+      <RadioButton fx:id="nagadRadioButton" layoutX="333.0" layoutY="74.0" mnemonicParsing="false" text="Nagad" />
+      <RadioButton fx:id="cardRadioButton" layoutX="551.0" layoutY="74.0" mnemonicParsing="false" text="Card" />
+      <TextField fx:id="phoneCardNumberTF" layoutX="88.0" layoutY="130.0" prefHeight="25.0" prefWidth="171.0" promptText="phone number/card number" />
+      <TextField fx:id="pinPassTF" layoutX="437.0" layoutY="130.0" promptText="PIN/Password" />
+      <Button layoutX="158.0" layoutY="186.0" mnemonicParsing="false" onAction="#handlePayNowButton" prefHeight="25.0" prefWidth="441.0" text="Pay Now" />
+      <Label fx:id="messageLabel" layoutX="233.0" layoutY="276.0" prefHeight="65.0" prefWidth="149.0" text="Label" />
+   </children>
+</AnchorPane>

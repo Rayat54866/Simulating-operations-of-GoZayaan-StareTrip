@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="513.0" prefWidth="713.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo54.LoginController">
+   <children>
+      <TextField fx:id="userIdTextField" layoutX="270.0" layoutY="163.0" />
+      <TextField fx:id="passwordTextField" layoutX="270.0" layoutY="215.0" />
+      <Button layoutX="319.0" layoutY="277.0" mnemonicParsing="false" onAction="#handleLoginButton" text="Login" />
+      <Text layoutX="185.0" layoutY="180.0" strokeType="OUTSIDE" strokeWidth="0.0" text="User ID" />
+      <Text layoutX="193.0" layoutY="232.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Password" />
+   </children>
+</AnchorPane>
