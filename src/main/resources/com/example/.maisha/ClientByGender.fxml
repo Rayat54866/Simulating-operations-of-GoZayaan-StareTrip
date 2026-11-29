@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project.maisha.ClientByGenderController">
+   <children>
+      <ComboBox fx:id="GenderComboBoxTf" layoutX="257.0" layoutY="51.0" prefWidth="150.0" />
+      <Label layoutX="202.0" layoutY="55.0" text="Gender" />
+      <Button layoutX="231.0" layoutY="108.0" mnemonicParsing="false" onAction="#handleFilterByGenderButtonOA" text="Filter By Gender" />
+      <TableView fx:id="TableView" layoutX="30.0" layoutY="170.0" prefHeight="200.0" prefWidth="504.0">
+        <columns>
+          <TableColumn fx:id="IDTableView" prefWidth="139.199951171875" text="Client ID" />
+          <TableColumn fx:id="nameTableView" prefWidth="176.800048828125" text="Name" />
+            <TableColumn fx:id="phoneNumberTableView" prefWidth="188.79998779296875" text="Phone Number" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

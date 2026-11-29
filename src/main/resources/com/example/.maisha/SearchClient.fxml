@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="450.0" prefWidth="626.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project.maisha.SearchClientController">
+   <children>
+      <TextField fx:id="AgentIDTF" layoutX="227.0" layoutY="45.0" />
+      <TableView fx:id="tableViewTF" layoutX="25.0" layoutY="198.0" prefHeight="200.0" prefWidth="569.0">
+        <columns>
+          <TableColumn fx:id="nameTC" prefWidth="112.79999160766602" text="Name" />
+          <TableColumn fx:id="genderTC" prefWidth="71.20001220703125" text="Gender" />
+            <TableColumn fx:id="AdressTC" prefWidth="137.59996032714844" text="Address" />
+            <TableColumn fx:id="numberTC" prefWidth="120.00006103515625" text="Number" />
+            <TableColumn fx:id="emailTC" prefWidth="129.60003662109375" text="Email" />
+        </columns>
+      </TableView>
+      <Button layoutX="236.0" layoutY="117.0" mnemonicParsing="false" onAction="#handleClientProfileButton" text="Client Profile" />
+      <Label layoutX="136.0" layoutY="49.0" text="Agent ID" />
+   </children>
+</AnchorPane>

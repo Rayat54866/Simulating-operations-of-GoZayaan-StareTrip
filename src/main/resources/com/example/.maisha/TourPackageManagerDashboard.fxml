@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane fx:id="DashboardBoarderpane" prefHeight="750.0" prefWidth="1100.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project.maisha.TourPackageManagerDashboardController">
+
+   <top>
+      <MenuBar BorderPane.alignment="CENTER">
+        <menus>
+          <Menu mnemonicParsing="false" text="File">
+            <items>
+              <MenuItem mnemonicParsing="false" text="Close" />
+            </items>
+          </Menu>
+          <Menu mnemonicParsing="false" text="Edit">
+            <items>
+              <MenuItem mnemonicParsing="false" text="Delete" />
+            </items>
+          </Menu>
+          <Menu mnemonicParsing="false" text="Help">
+            <items>
+              <MenuItem mnemonicParsing="false" text="About" />
+            </items>
+          </Menu>
+        </menus>
+      </MenuBar>
+   </top>
+   <left>
+      <VBox prefHeight="536.0" prefWidth="224.0" style="-fx-background-color: green;" BorderPane.alignment="CENTER">
+         <children>
+            <Button mnemonicParsing="false" onAction="#ViewTourPackage" prefHeight="66.0" prefWidth="224.0" text="View All Tour Packages" />
+            <Button mnemonicParsing="false" onAction="#addNewTourPackage" prefHeight="65.0" prefWidth="224.0" text="Add New Tour Package" />
+            <Button mnemonicParsing="false" onAction="#updatePackageInformation" prefHeight="60.0" prefWidth="228.0" text="Update Package Information" />
+            <Button mnemonicParsing="false" onAction="#searchTourPackageButton" prefHeight="61.0" prefWidth="224.0" text="Search Tour Package" />
+            <Button mnemonicParsing="false" onAction="#managePAckageAvailability" prefHeight="64.0" prefWidth="224.0" text="Manage Package Availability" />
+            <Button mnemonicParsing="false" onAction="#searchPackageBydestination" prefHeight="61.0" prefWidth="224.0" text="Search Package by Destination" />
+            <Button mnemonicParsing="false" onAction="#ViewTotalTourPackage" prefHeight="59.0" prefWidth="224.0" text="View Total Tour Package" />
+            <Button mnemonicParsing="false" onAction="#deleteTourPackageButton" prefHeight="58.0" prefWidth="224.0" text="Delete Tour Package" />
+            <Button mnemonicParsing="false" onAction="#logout" prefHeight="56.0" prefWidth="224.0" text="Logout" />
+         </children>
+      </VBox>
+   </left>
+   <bottom>
+      <Label prefHeight="18.0" prefWidth="636.0" style="-fx-background-color: gray;" text="Label" BorderPane.alignment="CENTER" />
+   </bottom>
+   <center>
+      <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER" />
+   </center>
+</BorderPane>
