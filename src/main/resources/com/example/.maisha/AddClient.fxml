@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project.maisha.AddClientController">
+
+   <children>
+      <Label layoutX="40.0" layoutY="29.0" text="Client ID" />
+      <Label layoutX="40.0" layoutY="65.0" text="Name" />
+      <Label layoutX="40.0" layoutY="101.0" text="Email" />
+      <Label layoutX="300.0" layoutY="29.0" text="phone Number" />
+      <Label layoutX="300.0" layoutY="65.0" text="Gender" />
+      <Label layoutX="300.0" layoutY="101.0" text="Address" />
+      <TextField fx:id="ClientIDTF" layoutX="99.0" layoutY="25.0" />
+      <TextField fx:id="NameTF" layoutX="100.0" layoutY="61.0" />
+      <TextField fx:id="emailTF" layoutX="79.0" layoutY="96.0" prefHeight="26.0" prefWidth="203.0" />
+      <TextField fx:id="phoneNumberTF" layoutX="389.0" layoutY="25.0" />
+      <ComboBox fx:id="genderComboboxTF" layoutX="390.0" layoutY="61.0" prefWidth="150.0" />
+      <TextArea fx:id="AdressTextAreaTf" layoutX="389.0" layoutY="94.0" prefHeight="39.0" prefWidth="150.0" />
+      <Button layoutX="125.0" layoutY="216.0" mnemonicParsing="false" onAction="#HandleAddClienttToTheClientlistButton" prefHeight="26.0" prefWidth="394.0" text="Add Client to the agentList" />
+      <Button layoutX="125.0" layoutY="268.0" mnemonicParsing="false" onAction="#handleAddClientToBinFileButton" prefHeight="26.0" prefWidth="394.0" text="Add Client to &quot;BinList&quot;" />
+      <Button layoutX="125.0" layoutY="312.0" mnemonicParsing="false" onAction="#handleAddClientToTextFileButton" prefHeight="26.0" prefWidth="394.0" text="Add Client to &quot;textList&quot;" />
+   </children>
+</AnchorPane>

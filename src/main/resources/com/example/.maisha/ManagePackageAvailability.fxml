@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project.maisha.ManagePackageAvailabilityController">
+   <children>
+      <Label layoutX="122.0" layoutY="70.0" text="Package name" />
+      <TableView fx:id="TableView" layoutX="85.0" layoutY="168.0" prefHeight="200.0" prefWidth="342.0">
+        <columns>
+          <TableColumn fx:id="packagenameTableColumn" prefWidth="112.79998779296875" text="Package Name" />
+          <TableColumn fx:id="priceTableColumn" prefWidth="101.60003662109375" text="Price " />
+            <TableColumn fx:id="AvailabilityTableColumn" prefWidth="128.0" text="Availability" />
+        </columns>
+      </TableView>
+      <Button layoutX="446.0" layoutY="226.0" mnemonicParsing="false" onAction="#handleUpdateAvailabilityButton" text="Update Availability" />
+      <ComboBox fx:id="AvailabilityCombobox" layoutX="435.0" layoutY="192.0" prefWidth="150.0" promptText="Availability" />
+      <ComboBox fx:id="packagenameCombobox" layoutX="207.0" layoutY="66.0" prefWidth="150.0" />
+      <Button layoutX="225.0" layoutY="117.0" mnemonicParsing="false" onAction="#handleShowButton" text="Show" />
+      <Label fx:id="labelTF" layoutX="435.0" layoutY="260.0" prefHeight="81.0" prefWidth="158.0" />
+   </children>
+</AnchorPane>

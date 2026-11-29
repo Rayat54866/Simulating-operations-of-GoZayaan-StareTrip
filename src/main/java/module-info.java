@@ -1,13 +1,11 @@
-module com.example.demo54 {
+module com.example.project {
     requires javafx.controls;
     requires javafx.fxml;
-    requires java.desktop;
     requires javafx.graphics;
 
-    opens com.example.demo54 to javafx.fxml;
-    exports com.example.demo54;
-    exports com.example.demo54.Rayat.User3;
-    opens com.example.demo54.Rayat.User3 to javafx.fxml;
-    exports com.example.demo54.Rayat.User4;
-    opens com.example.demo54.Rayat.User4 to javafx.fxml;
+
+    opens com.example.project to javafx.fxml;
+    exports com.example.project;
+    exports com.example.project.maisha;
+    opens com.example.project.maisha to javafx.fxml;
 }
