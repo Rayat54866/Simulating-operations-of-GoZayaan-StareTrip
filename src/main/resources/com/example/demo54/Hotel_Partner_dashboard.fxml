@@ -42,7 +42,7 @@
             <Button mnemonicParsing="false" onAction="#roomTypesButtonOA" prefHeight="55.0" prefWidth="162.0" text="Room Types" />
             <Button mnemonicParsing="false" onAction="#hotelLocationButtonOA" prefHeight="58.0" prefWidth="153.0" text="Hotel Locations" />
             <Button mnemonicParsing="false" onAction="#availableRoomCountButtonOA" prefHeight="54.0" prefWidth="149.0" text="Available Room Count" />
-            <Button mnemonicParsing="false" onAction="#hotelRatingButtonOA" prefHeight="63.0" prefWidth="194.0" text="Hotel Ratings" />
+            <Button mnemonicParsing="false" onAction="#hotelCatagoryButtonOA" prefHeight="63.0" prefWidth="194.0" text="Hotel Catagory" />
             <Button mnemonicParsing="false" onAction="#logOutButtonOA" prefHeight="39.0" prefWidth="144.0" text="Log Out" />
          </children>
       </VBox>

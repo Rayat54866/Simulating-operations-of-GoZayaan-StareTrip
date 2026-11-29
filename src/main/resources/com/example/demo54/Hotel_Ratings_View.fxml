@@ -6,13 +6,12 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo54.View_Hotel_Ratings_Controller">
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo54.View_Hotel_Catagory_Controller">
    <children>
       <TableView fx:id="hotelRatingTV" layoutX="147.0" layoutY="107.0" prefHeight="200.0" prefWidth="305.0">
          <columns>
             <TableColumn fx:id="hotelRatingNameTC" prefWidth="163.20001220703125" text="Hotel Name" />
-            <TableColumn fx:id="ratingHotelTC" prefWidth="141.5999755859375" text="Rating" />
+            <TableColumn fx:id="catagoryHotelTC" prefWidth="141.5999755859375" text="Hotel Catagory" />
          </columns>
       </TableView>
       <Label layoutX="250.0" layoutY="47.0" text="Hotel Rating">

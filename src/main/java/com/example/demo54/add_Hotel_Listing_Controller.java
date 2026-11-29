@@ -6,8 +6,7 @@ import javafx.scene.control.CheckBox;
 import javafx.scene.control.ComboBox;
 import javafx.scene.control.TextField;
 
-public class add_Hotel_Listing_Controller
-{
+public class add_Hotel_Listing_Controller {
     @javafx.fxml.FXML
     private TextField contactNumberTF;
     @javafx.fxml.FXML
@@ -18,6 +17,10 @@ public class add_Hotel_Listing_Controller
     private TextField hotelNameTF;
     @javafx.fxml.FXML
     private CheckBox isAvailableCheckBox;
+    @javafx.fxml.FXML
+    private TextField numberOfRoomsTF;
+    @javafx.fxml.FXML
+    private ComboBox<String> roomTypeCB;
 
     @javafx.fxml.FXML
     public void initialize() {
@@ -25,6 +28,11 @@ public class add_Hotel_Listing_Controller
         hotelCatagoryCB.getItems().add("3 Star");
         hotelCatagoryCB.getItems().add("4 Star");
         hotelCatagoryCB.getItems().add("5 Star");
+
+        roomTypeCB.getItems().add("Single");
+        roomTypeCB.getItems().add("Double");
+        roomTypeCB.getItems().add("Deluxe");
+        roomTypeCB.getItems().add("Suite");
 
 
     }
@@ -36,22 +44,29 @@ public class add_Hotel_Listing_Controller
         String category = hotelCatagoryCB.getValue();
         String city = cityNameTF.getText();
         String contact = contactNumberTF.getText();
+
+        String roomType = roomTypeCB.getValue();
+        int numberOfRooms = Integer.parseInt(numberOfRoomsTF.getText());
+
         boolean available = isAvailableCheckBox.isSelected();
 
-        if (hotelName.isEmpty() || category == null ||
-                city.isEmpty() || contact.isEmpty()) {
-
+        if (hotelName.isEmpty() || category == null || city.isEmpty() || contact.isEmpty() || roomType == null || numberOfRooms <= 0) {
             Alert alert = new Alert(Alert.AlertType.ERROR);
-            alert.setContentText("Please fill in all the information.");
+            alert.setContentText("Please fill in all information correctly.");
             alert.show();
 
         }
-
         else {
 
             Hotel hotel = new Hotel(
-                    hotelName, category, city, contact, available
-            );
+                    hotelName,
+                    category,
+                    city,
+                    contact,
+                    roomType,
+                    numberOfRooms,
+                    available
+                        );
 
             Hotel_Data.hotelList.add(hotel);
 
@@ -60,11 +75,13 @@ public class add_Hotel_Listing_Controller
             alert.show();
 
             hotelNameTF.clear();
-            hotelCatagoryCB.setValue(null);
             cityNameTF.clear();
             contactNumberTF.clear();
-            isAvailableCheckBox.setSelected(false);
+            numberOfRoomsTF.clear();
 
+            hotelCatagoryCB.setValue(null);
+            roomTypeCB.setValue(null);
+            isAvailableCheckBox.setSelected(false);
         }
     }
 }

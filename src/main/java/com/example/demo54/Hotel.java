@@ -2,14 +2,17 @@ package com.example.demo54;
 
 public class Hotel {
 
-    private String hotelName, hotelCategory, cityName, contactNumber;
+    private String hotelName, hotelCategory, cityName, contactNumber, roomType;
+    private int numberOfRooms;
     private boolean isAvailable;
 
-    public Hotel(String hotelName, String hotelCategory, String cityName, String contactNumber, boolean isAvailable) {
+    public Hotel(String hotelName, String hotelCategory, String cityName, String contactNumber, String roomType, int numberOfRooms, boolean isAvailable) {
         this.hotelName = hotelName;
         this.hotelCategory = hotelCategory;
         this.cityName = cityName;
         this.contactNumber = contactNumber;
+        this.roomType = roomType;
+        this.numberOfRooms = numberOfRooms;
         this.isAvailable = isAvailable;
     }
 
@@ -17,22 +20,27 @@ public class Hotel {
         return hotelName;
     }
 
-    public String getHotelCategory() {
-        return hotelCategory;
+    public boolean isAvailable() {
+        return isAvailable;
     }
 
-    public String getCityName() {
-        return cityName;
+    public int getNumberOfRooms() {
+        return numberOfRooms;
+    }
+
+    public String getRoomType() {
+        return roomType;
     }
 
     public String getContactNumber() {
         return contactNumber;
     }
 
-    public boolean isAvailable() {
-        return isAvailable;
+    public String getCityName() {
+        return cityName;
     }
 
-
-
+    public String getHotelCategory() {
+        return hotelCategory;
+    }
 }

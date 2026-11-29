@@ -8,13 +8,15 @@
 
 <AnchorPane prefHeight="472.0" prefWidth="790.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo54.View_Hotel_Listings_Controller">
    <children>
-      <TableView fx:id="viewListingsTV" layoutX="64.0" layoutY="106.0" prefHeight="200.0" prefWidth="700.0">
+      <TableView fx:id="viewListingsTV" layoutX="14.0" layoutY="105.0" prefHeight="200.0" prefWidth="830.0">
         <columns>
           <TableColumn fx:id="hotelNameTC" prefWidth="167.19997882843018" text="Hotel Name" />
           <TableColumn fx:id="cityNameTC" prefWidth="116.00001525878906" text="City" />
             <TableColumn fx:id="hotelCatagoryTC" prefWidth="120.79998779296875" text="Catagory" />
             <TableColumn fx:id="contactNumberTC" prefWidth="145.5999755859375" text="Contact Number" />
-            <TableColumn fx:id="isListingAvailableTC" prefWidth="152.800048828125" text="Is available" />
+            <TableColumn fx:id="isListingAvailableTC" prefWidth="85.60009765625" text="Is available" />
+            <TableColumn fx:id="roomTypeTC" prefWidth="85.60009765625" text="Room Type" />
+            <TableColumn fx:id="numberOfRoomsTC" prefWidth="106.39999999999998" text="No. of Room" />
         </columns>
       </TableView>
       <Label layoutX="342.0" layoutY="36.0" prefHeight="18.0" prefWidth="217.0" text="Hotel Listings">

@@ -44,17 +44,6 @@ public class Hotel_Partner_dashboard_Controller
     }
 
     @javafx.fxml.FXML
-    public void hotelRatingButtonOA(ActionEvent actionEvent) {
-        try {
-        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("Hotel_Ratings_View.fxml"));
-        hotelPartnerDashboardBorderPane.setCenter(fxmlLoader.load());
-    }
-    catch (IOException e) {
-        //
-    }
-    }
-
-    @javafx.fxml.FXML
     public void availableHotelButtonOA(ActionEvent actionEvent) {
         try {
         FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("Available_Hotels_View.fxml"));
@@ -128,4 +117,14 @@ public class Hotel_Partner_dashboard_Controller
 
     }
 
+    @javafx.fxml.FXML
+    public void hotelCatagoryButtonOA(ActionEvent actionEvent) {
+        try {
+            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("Hotel_Ratings_View.fxml"));
+            hotelPartnerDashboardBorderPane.setCenter(fxmlLoader.load());
+        }
+        catch (IOException e) {
+            //
+        }
+    }
 }

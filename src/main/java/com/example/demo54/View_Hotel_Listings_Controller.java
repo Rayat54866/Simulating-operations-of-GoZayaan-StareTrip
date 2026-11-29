@@ -19,6 +19,10 @@ public class View_Hotel_Listings_Controller
     private TableView<Hotel> viewListingsTV;
     @javafx.fxml.FXML
     private TableColumn<Hotel, Boolean> isListingAvailableTC;
+    @javafx.fxml.FXML
+    private TableColumn<Hotel, String> roomTypeTC;
+    @javafx.fxml.FXML
+    private TableColumn<Hotel, Integer> numberOfRoomsTC;
 
     @javafx.fxml.FXML
     public void initialize() {
@@ -27,7 +31,10 @@ public class View_Hotel_Listings_Controller
         hotelCatagoryTC.setCellValueFactory(new PropertyValueFactory<>("hotelCategory"));
         cityNameTC.setCellValueFactory(new PropertyValueFactory<>("cityName"));
         contactNumberTC.setCellValueFactory(new PropertyValueFactory<>("contactNumber"));
-        isListingAvailableTC.setCellValueFactory(new PropertyValueFactory<>("isAvailable"));
+        isListingAvailableTC.setCellValueFactory(new PropertyValueFactory<>("available"));
+        roomTypeTC.setCellValueFactory(new PropertyValueFactory<>("roomType"));
+        numberOfRoomsTC.setCellValueFactory(new PropertyValueFactory<>("numberOfRooms"));
+
         viewListingsTV.setItems(FXCollections.observableArrayList(Hotel_Data.hotelList));
 
     }
