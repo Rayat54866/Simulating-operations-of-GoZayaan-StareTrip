@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="790.0" prefWidth="842.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo54.AddFlightScheduleController">
+   <children>
+      <TextField fx:id="flightNumTF" layoutX="132.0" layoutY="32.0" promptText="Flight Number" />
+      <TextField fx:id="departureCityTF" layoutX="132.0" layoutY="89.0" promptText="Departure City" />
+      <TextField fx:id="destinationTF" layoutX="132.0" layoutY="143.0" promptText="Destination" />
+      <DatePicker fx:id="departureDateDP" layoutX="477.0" layoutY="32.0" promptText="Departure Date" />
+      <TextField fx:id="departureTimeTF" layoutX="477.0" layoutY="89.0" promptText="Departure Time" />
+      <TextField fx:id="arrivalTimeTF" layoutX="477.0" layoutY="143.0" promptText="Arrival Time" />
+      <TextField fx:id="seatCapacityTF" layoutX="132.0" layoutY="206.0" promptText="Seat Capacity" />
+      <TextField fx:id="fareTF" layoutX="477.0" layoutY="206.0" promptText="Fare" />
+      <Button layoutX="105.0" layoutY="275.0" mnemonicParsing="false" onAction="#handleAddFligthButton" prefHeight="25.0" prefWidth="619.0" text="Add Flight" />
+      <TableView fx:id="addFlightScheduleTV" layoutX="21.0" layoutY="414.0" prefHeight="200.0" prefWidth="767.0">
+        <columns>
+          <TableColumn fx:id="flightNoTC" prefWidth="121.33333778381348" text="Flight No" />
+          <TableColumn fx:id="depCityTC" prefWidth="108.66665649414062" text="Departure city" />
+            <TableColumn fx:id="destinationTC" prefWidth="117.33332824707031" text="Destination" />
+            <TableColumn fx:id="seatCapTC" prefWidth="85.33331298828125" text="Seat capacity" />
+            <TableColumn fx:id="depDateTC" prefWidth="100.00003051757812" text="Departure Date" />
+            <TableColumn fx:id="arrivalTimeTC" prefWidth="119.3333740234375" text="Arrival Time" />
+            <TableColumn fx:id="fareTC" prefWidth="126.0" text="Fare" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>
